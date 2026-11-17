@@ -1,6 +1,6 @@
 cask "quota-station" do
-  version "1.2.0"
-  sha256 "bb3c10b525f8a143c1b94ff84444a3d3fe8691f23b12357622c7c71068516392"
+  version "1.3.0"
+  sha256 "2a88e5117228612801a94ff20b4adee7f9145807013df752aa603e2f8eec59a7"
 
   url "https://github.com/shin315/quota-station/releases/download/v#{version}/Quota.Station_#{version}_universal.dmg"
   name "Quota Station"
